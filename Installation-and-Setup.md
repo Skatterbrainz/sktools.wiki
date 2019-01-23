@@ -3,8 +3,8 @@
 Since sktools is a PowerShell module, you install it as follows:
 
 * Open a PowerShell console using "Run as Administrator"
-* Enter ```Install-Module sktools``` (note: If dbatools is not already installed, it will be installed along with sktools)
-* Import the sktools module by typing ```Import-Module sktools```
+* Enter ```powershell Install-Module sktools``` (note: If dbatools is not already installed, it will be installed along with sktools)
+* Import the sktools module by typing ```powershell Import-Module sktools```
 
 This will load two commands/functions:  Install-SkatterTools, and Start-SkatterTools.
 
@@ -22,4 +22,8 @@ After editing the file, save and close it.
 
 ### Start-SkatterTools
 
+In the same PowerShell console, enter ```powershell Start-SkatterTools```
+
 This command initializes the PoSHServer web service and provides the support to SkatterTools.  Once loaded, you should see a confirmation which includes version number and other information.  At this point, minimize the PowerShell console, and open your web browser and navigate to http://localhost:8080.
+
+Note: If you need to use a different TCP port than 8080, use the ```-Port``` parameter (e.g. ```powershell Start-SkatterTools -Port 8181```).
