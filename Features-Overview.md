@@ -63,3 +63,11 @@
 ## More Features
 
 The lower section of the sidebar menu also contains additional features like "Downloads", "Learning" and "Acknowledgements"
+
+## Custom Reports
+
+The "Custom Reports" feature under CM Inventory, is a collection of .sql files stored in the "reports" folder beneath the module "webui" folder.  These files were created in SQL Server Management Studio (SSMS) against the Configuration Manager database and exported.  The web page simply displays the file names found in that folder.  You can add more report files, or modify the existing files.
+
+### Chart Features
+
+Reports that include 'Summary Chart', 'Pie Chart' or 'Bar Chart' in the name, will trigger a function to invoke Google Charts API objects for the appropriate chart types.  These are best-suited for tabular data results which fit chart styles.  The 'Summary Chart' label invokes both pie and bar charts.  In all cases, the chart objects are rendered at the top of the report page.
