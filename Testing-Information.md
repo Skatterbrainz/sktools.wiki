@@ -20,3 +20,4 @@ sktools was developed with PowerShell 5.1 (aka Windows PowerShell 5.1). It was a
 * Integrated authentication often behaves differently by web browser. For example, in some browsers you may still be prompted to enter credentials when connecting to Configuration Manager or to Active Directory.
 * Antivirus and Anti-malware products/services may interfere with SkatterTools.
 * Firewall settings may interfere with remote connections to Active Directory, Configuration Manager SQL Server, the SMS Provider, and to other Windows machines across the network.
+* Some features may be dependent upon the version of Configuration Manager in use. Older versions of Configuration Manager may not work properly.
