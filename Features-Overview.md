@@ -18,12 +18,46 @@
 
 ## Configuration Manager Features
 
-  * Assets
-    * Devices
-    * Users
-    * User Collections
-    * Device Collections
-  * Software
-  * Inventory
-  * Monitoring
-  * Site
+### Assets
+  * Devices
+    * View, Filter, Search
+    * Inventory data: machine, os, software, updates, network, disks, etc.
+    * Tools: gpupdate, ccm repair, restart computer, etc.
+    * Add to / Remove from Collections
+  * Users
+    * View, Filter, Search
+    * Inventory data, AD links
+    * Add to / Remove from Collections
+  * User Collections
+    * View, Filter, Search
+    * Add/Remove members
+  * Device Collections
+    * View, Filter, Search
+    * Add/Remove members
+### Software
+  * Applications
+  * Packages
+  * Operating System Images
+  * Operating System Upgrade Packages
+  * Boot Images
+  * Task Sequences
+  * Scripts
+### Inventory
+  * Software Inventory (installed software products)
+  * Software Files (inventoried software files)
+### Monitoring
+  * Site and Component Status dashboards
+  * Queries
+  * Reports (link to SSRS site)
+  * Deployment Status Summary
+  * SQL Server status
+  * Database Recovery Model
+### Site
+  * Discovery Methods
+  * Maintenance Tasks
+  * Accounts / Admins
+  * Roles
+
+## More Features
+
+The lower section of the sidebar menu also contains additional features like "Downloads", "Learning" and "Acknowledgements"
