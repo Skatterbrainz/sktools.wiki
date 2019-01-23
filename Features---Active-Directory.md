@@ -12,4 +12,13 @@
     * Inventory: machine, os, cpu, memory, disks, software, updates, network, etc.
   * Sites and Site Links
   * Organizational Units (explorer)
-  * Custom Reports (see below)
+    * Browse Organizational Units, view and open accounts (users, computers, groups)
+  * AD Reports
+
+## AD Reports
+
+  * User counts by X days since last logon (30, 60, 90, 180, 365)
+  * User counts by disabled account
+  * User counts by non-expiring passwords
+  * User counts by password expiring within 14 days
+  * Computer counts by X days since last logon (30, 60, 90, 180, 365)
