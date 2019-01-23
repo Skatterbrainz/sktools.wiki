@@ -44,7 +44,9 @@
   * Scripts
 ### Inventory
   * Software Inventory (installed software products)
+    * Find computers with specific product/version
   * Software Files (inventoried software files)
+    * Find computers with specific software file
 ### Monitoring
   * Site and Component Status dashboards
   * Queries
